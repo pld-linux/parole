@@ -1,7 +1,7 @@
 Summary:	Simple media player based on the GStreamer framework
 Name:		parole
 Version:	4.20.0
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		X11/Applications/Multimedia
 Source0:	https://archive.xfce.org/src/apps/parole/4.20/%{name}-%{version}.tar.xz
