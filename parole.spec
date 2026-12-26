@@ -1,11 +1,11 @@
 Summary:	Simple media player based on the GStreamer framework
 Name:		parole
-Version:	4.20.0
-Release:	2
+Version:	4.20.1
+Release:	1
 License:	GPL v2
 Group:		X11/Applications/Multimedia
 Source0:	https://archive.xfce.org/src/apps/parole/4.20/%{name}-%{version}.tar.xz
-# Source0-md5:	388dee33b1d06ee89f007b4cb08dedaf
+# Source0-md5:	a31d05355a1554037181972222d2eb6c
 URL:		https://www.xfce.org/projects/parole/
 BuildRequires:	clutter-devel >= 1.16.4
 BuildRequires:	clutter-gtk-devel >= 1.4.4
@@ -70,9 +70,9 @@ rm -rf $RPM_BUILD_ROOT
 %doc AUTHORS NEWS TODO
 %attr(755,root,root) %{_bindir}/parole
 %dir %{_libdir}/parole-0
-%attr(755,root,root) %{_libdir}/parole-0/*.so
+%{_libdir}/parole-0/*.so
 %{_datadir}/parole
 %{_desktopdir}/org.xfce.Parole.desktop
 %{_iconsdir}/hicolor/*/apps/org.xfce.parole.*
 %{_iconsdir}/hicolor/*/apps/parole-extension*
-%{_datadir}/metainfo/parole.appdata.xml
+%{_datadir}/metainfo/org.xfce.Parole.appdata.xml
